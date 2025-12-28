@@ -1,6 +1,7 @@
-langchain
-langchain-community
-sentence-transformers
+langchain==0.1.16
+langchain-community==0.0.34
+langchain-core==0.1.45
 faiss-cpu
+sentence-transformers
 streamlit
-pypdf
+ollama
