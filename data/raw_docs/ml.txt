@@ -1,0 +1,29 @@
+Question: What is Machine Learning?
+Answer: Machine Learning is a field of AI that enables systems to learn from data.
+
+Question: What are the types of Machine Learning?
+Answer: Supervised, Unsupervised, and Reinforcement Learning.
+
+Question: What is supervised learning?
+Answer: Supervised learning uses labeled data to train models.
+
+Question: What is unsupervised learning?
+Answer: Unsupervised learning works with unlabeled data.
+
+Question: What is overfitting?
+Answer: Overfitting occurs when a model performs well on training data but poorly on new data.
+
+Question: What is underfitting?
+Answer: Underfitting happens when a model is too simple to capture patterns.
+
+Question: What is training data?
+Answer: Training data is used to train a machine learning model.
+
+Question: What is testing data?
+Answer: Testing data is used to evaluate model performance.
+
+Question: What is accuracy?
+Answer: Accuracy measures the percentage of correct predictions.
+
+Question: What is a feature?
+Answer: A feature is an input variable used to make predictions.

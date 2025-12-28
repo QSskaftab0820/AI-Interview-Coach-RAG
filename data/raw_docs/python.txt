@@ -1,0 +1,29 @@
+Question: What is Python?
+Answer: Python is a high-level programming language known for its simplicity and readability.
+
+Question: What are Python lists?
+Answer: Lists are mutable data structures in Python used to store multiple items in a single variable.
+
+Question: What is a tuple?
+Answer: A tuple is an immutable data structure used to store ordered collections of elements.
+
+Question: What is a dictionary?
+Answer: A dictionary stores data in key-value pairs.
+
+Question: What is the difference between list and tuple?
+Answer: Lists are mutable, whereas tuples are immutable.
+
+Question: What is a function in Python?
+Answer: A function is a block of reusable code that performs a specific task.
+
+Question: What is a module in Python?
+Answer: A module is a file containing Python code such as functions and variables.
+
+Question: What is exception handling?
+Answer: Exception handling is used to manage runtime errors using try and except blocks.
+
+Question: What is PEP 8?
+Answer: PEP 8 is the official style guide for writing Python code.
+
+Question: What is indentation in Python?
+Answer: Indentation is used to define code blocks in Python.

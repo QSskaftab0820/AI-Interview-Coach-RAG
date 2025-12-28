@@ -1,0 +1,29 @@
+Question: Tell me about yourself
+Answer: I am a motivated professional with a strong interest in learning and growing in my career. I have built a solid foundation in my field through education and hands-on projects, and I am eager to apply my skills in a real-world environment.
+
+Question: What are your strengths?
+Answer: My strengths include problem-solving, continuous learning, and adaptability. I am able to understand new concepts quickly and apply them effectively.
+
+Question: What are your weaknesses?
+Answer: I sometimes focus too much on details, but I am learning to balance perfection with efficiency by managing time better.
+
+Question: Why should we hire you?
+Answer: You should hire me because I am dedicated, quick to learn, and committed to contributing positively to the organization while continuously improving my skills.
+
+Question: Why do you want to work here?
+Answer: I want to work here because the company’s values, growth opportunities, and learning culture align with my career goals.
+
+Question: Where do you see yourself in 5 years?
+Answer: In five years, I see myself as a skilled professional who has grown within the organization and taken on greater responsibilities.
+
+Question: How do you handle pressure?
+Answer: I handle pressure by staying calm, prioritizing tasks, and focusing on solving problems step by step.
+
+Question: Are you willing to learn new skills?
+Answer: Yes, I strongly believe continuous learning is essential for professional growth and I actively work on improving my skills.
+
+Question: How do you handle failure?
+Answer: I treat failure as a learning opportunity and analyze what went wrong so I can improve in the future.
+
+Question: Do you have any questions for us?
+Answer: Yes, I would like to know more about the team structure and growth opportunities in this role.

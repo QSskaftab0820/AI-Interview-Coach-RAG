@@ -1,0 +1,29 @@
+Question: What is SQL?
+Answer: SQL is a language used to manage and query relational databases.
+
+Question: What is a primary key?
+Answer: A primary key uniquely identifies each record in a table.
+
+Question: What is a foreign key?
+Answer: A foreign key links one table to another table.
+
+Question: What is a JOIN?
+Answer: JOIN is used to combine rows from multiple tables.
+
+Question: What are the types of JOINs?
+Answer: INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL JOIN.
+
+Question: What is normalization?
+Answer: Normalization organizes data to reduce redundancy.
+
+Question: What is a WHERE clause?
+Answer: WHERE is used to filter records based on conditions.
+
+Question: What is GROUP BY?
+Answer: GROUP BY groups rows that have the same values.
+
+Question: What is HAVING?
+Answer: HAVING filters grouped data after GROUP BY.
+
+Question: What is an index?
+Answer: An index improves the speed of data retrieval operations.
